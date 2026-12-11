@@ -14,7 +14,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # The 2.0 docs, at the site root.
       - uses: retypeapp/action-build@latest
+
+      # The 1.x docs (their own Retype project in v1/), into /v1/ of the same site.
+      - name: Build the 1.x docs
+        run: |
+          command -v retype >/dev/null || export PATH="$PATH:$HOME/.dotnet/tools"
+          retype build v1 --output "$RETYPE_OUTPUT_PATH/v1"
+          test -e "$RETYPE_OUTPUT_PATH/v1/resources/js/config.js"
 
       - uses: retypeapp/action-github-pages@latest
         with:

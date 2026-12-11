@@ -1,0 +1,20 @@
+# The 1.x docs, published under /v1/ of the same site as the 2.0 docs (see ../retype.yml and the workflow).
+input: .
+output: .retype
+
+url: jbernardic.github.io/VertexAnimationToolkit-docs/v1/
+
+start:
+  # Uncomment the next line to try Retype Pro features
+  # pro: true
+
+branding:
+  title: Vertex Animation Toolkit
+  label: "1.x"
+
+# links:
+# - text: Getting Started
+#   link: https://retype.com/guides/getting-started/
+
+footer:
+  copyright: "&copy; Copyright {{ year }}. All rights reserved."

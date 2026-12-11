@@ -1,6 +1,6 @@
 {
   "version": "4.6.0",
-  "created": "2026-08-14T11:36:36Z",
+  "created": "2026-12-11T15:01:49Z",
   "files": [
     {
       "path": ".nojekyll"
@@ -10,42 +10,6 @@
     },
     {
       "path": "404.md"
-    },
-    {
-      "path": "assets\\getstarted_2.png"
-    },
-    {
-      "path": "assets\\getstarted_3.png"
-    },
-    {
-      "path": "assets\\getstarted_4.png"
-    },
-    {
-      "path": "assets\\getstarted_5_1.png"
-    },
-    {
-      "path": "assets\\getstarted_5.jpg"
-    },
-    {
-      "path": "assets\\getstarted_5.png"
-    },
-    {
-      "path": "assets\\installation.png"
-    },
-    {
-      "path": "assets\\playanimation.png"
-    },
-    {
-      "path": "assets\\playhelper.png"
-    },
-    {
-      "path": "assets\\vertexanimationinstance_1.png"
-    },
-    {
-      "path": "assets\\vertexanimationinstance_2.png"
-    },
-    {
-      "path": "assets\\vertexanimationtextures_1.png"
     },
     {
       "path": "changelog.md"
@@ -60,28 +24,133 @@
       "path": "get_started\\01-installation\\index.html"
     },
     {
-      "path": "get_started\\02-generate_textures.md"
+      "path": "get_started\\02-first_bake.md"
     },
     {
-      "path": "get_started\\02-generate_textures\\index.html"
+      "path": "get_started\\02-first_bake\\index.html"
     },
     {
-      "path": "get_started\\03-material_setup.md"
+      "path": "get_started\\03-place_characters.md"
     },
     {
-      "path": "get_started\\03-material_setup\\index.html"
+      "path": "get_started\\03-place_characters\\index.html"
     },
     {
-      "path": "get_started\\04-runtime.md"
+      "path": "get_started\\04-spawn_crowd.md"
     },
     {
-      "path": "get_started\\04-runtime\\index.html"
+      "path": "get_started\\04-spawn_crowd\\index.html"
     },
     {
-      "path": "get_started\\05-max_texture_size.md"
+      "path": "guides\\01-bake_profile.md"
     },
     {
-      "path": "get_started\\05-max_texture_size\\index.html"
+      "path": "guides\\01-bake_profile\\index.html"
+    },
+    {
+      "path": "guides\\02-animations.md"
+    },
+    {
+      "path": "guides\\02-animations\\index.html"
+    },
+    {
+      "path": "guides\\03-materials.md"
+    },
+    {
+      "path": "guides\\03-materials\\index.html"
+    },
+    {
+      "path": "guides\\04-performance.md"
+    },
+    {
+      "path": "guides\\04-performance\\index.html"
+    },
+    {
+      "path": "guides\\05-automation.md"
+    },
+    {
+      "path": "guides\\05-automation\\index.html"
+    },
+    {
+      "path": "guides\\06-uefn.md"
+    },
+    {
+      "path": "guides\\06-uefn\\index.html"
+    },
+    {
+      "path": "images\\get-started\\bake-finished.png"
+    },
+    {
+      "path": "images\\get-started\\bake-folder.png"
+    },
+    {
+      "path": "images\\get-started\\bake-vat-menu.png"
+    },
+    {
+      "path": "images\\get-started\\crowd-component.png"
+    },
+    {
+      "path": "images\\get-started\\crowd-in-game.png"
+    },
+    {
+      "path": "images\\get-started\\drag-into-level.png"
+    },
+    {
+      "path": "images\\get-started\\move-graph.png"
+    },
+    {
+      "path": "images\\get-started\\placed-crowd.png"
+    },
+    {
+      "path": "images\\get-started\\play-animation-node.png"
+    },
+    {
+      "path": "images\\get-started\\plugins-window.png"
+    },
+    {
+      "path": "images\\get-started\\save-dialog.png"
+    },
+    {
+      "path": "images\\get-started\\select-animations.png"
+    },
+    {
+      "path": "images\\get-started\\single-instance-details.png"
+    },
+    {
+      "path": "images\\get-started\\spawn-graph.png"
+    },
+    {
+      "path": "images\\guides\\bake-profile.png"
+    },
+    {
+      "path": "images\\guides\\custom-data-blueprint.png"
+    },
+    {
+      "path": "images\\guides\\custom-data-material.png"
+    },
+    {
+      "path": "images\\guides\\match-speed-graph.png"
+    },
+    {
+      "path": "images\\guides\\notify-event.png"
+    },
+    {
+      "path": "images\\guides\\shadow-distance-setting.png"
+    },
+    {
+      "path": "images\\guides\\uefn-bake-profile.png"
+    },
+    {
+      "path": "images\\guides\\uefn-in-island.png"
+    },
+    {
+      "path": "images\\guides\\uefn-material-instance.png"
+    },
+    {
+      "path": "images\\guides\\uefn-migrate.png"
+    },
+    {
+      "path": "images\\introduction\\showcase-video.png"
     },
     {
       "path": "index.html"
@@ -93,16 +162,46 @@
       "path": "llms.txt"
     },
     {
-      "path": "material_nodes\\01-play_animation.md"
+      "path": "reference\\01-bake_profile.md"
     },
     {
-      "path": "material_nodes\\01-play_animation\\index.html"
+      "path": "reference\\01-bake_profile\\index.html"
     },
     {
-      "path": "material_nodes\\02-play_helper.md"
+      "path": "reference\\02-crowd_mesh.md"
     },
     {
-      "path": "material_nodes\\02-play_helper\\index.html"
+      "path": "reference\\02-crowd_mesh\\index.html"
+    },
+    {
+      "path": "reference\\03-single_instance.md"
+    },
+    {
+      "path": "reference\\03-single_instance\\index.html"
+    },
+    {
+      "path": "reference\\04-animation_set.md"
+    },
+    {
+      "path": "reference\\04-animation_set\\index.html"
+    },
+    {
+      "path": "reference\\05-project_settings.md"
+    },
+    {
+      "path": "reference\\05-project_settings\\index.html"
+    },
+    {
+      "path": "reference\\06-how_it_works.md"
+    },
+    {
+      "path": "reference\\06-how_it_works\\index.html"
+    },
+    {
+      "path": "reference\\07-material_functions.md"
+    },
+    {
+      "path": "reference\\07-material_functions\\index.html"
     },
     {
       "path": "resources\\css\\retype.css"
@@ -150,25 +249,13 @@
       "path": "robots.txt"
     },
     {
-      "path": "runtime\\01-ism_hism.md"
-    },
-    {
-      "path": "runtime\\01-ism_hism\\index.html"
-    },
-    {
-      "path": "runtime\\02-vertex_animation_subsystem.md"
-    },
-    {
-      "path": "runtime\\02-vertex_animation_subsystem\\index.html"
-    },
-    {
-      "path": "runtime\\03-vertex_animation_instance.md"
-    },
-    {
-      "path": "runtime\\03-vertex_animation_instance\\index.html"
-    },
-    {
       "path": "sitemap.xml"
+    },
+    {
+      "path": "upgrading.md"
+    },
+    {
+      "path": "upgrading\\index.html"
     }
   ]
 }

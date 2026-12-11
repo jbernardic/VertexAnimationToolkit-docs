@@ -1,2 +1,4 @@
-expanded: true
+label: Get Started
 icon: rocket
+expanded: true
+order: 90
