@@ -4,7 +4,7 @@ Fill your levels with **thousands of animated characters** without slowing your 
 
 Zombie hordes, armies, stadium crowds, city streets: bake your character once, then place or spawn as many as you need.
 
-![](images/introduction/showcase-video.png)
+[!embed](https://www.youtube.com/watch?v=hYG7MrAtFXQ)
 
 [!button variant="primary" icon="rocket" text="Get Started"](get_started/01-installation.md)
 
