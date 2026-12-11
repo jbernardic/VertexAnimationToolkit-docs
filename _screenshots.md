@@ -4,12 +4,8 @@ Not part of the site: Retype skips files whose names start with an underscore.
 Every image in the docs is a placeholder for now. Take each screenshot at 1600 x 900 or larger (16:9 looks best),
 save it as PNG under the same name and it replaces the placeholder on its page.
 
-The showcase video: in `index.md`, replace the image line under the SHOWCASE VIDEO comment with
-`[!embed](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)`.
-
 | File | Page | What to show |
 |---|---|---|
-| `images/introduction/showcase-video.png` | Showcase video | Thousands of animated characters, baked in one click. |
 | `images/get-started/plugins-window.png` | Install the plugin | Edit > Plugins: Vertex Animation Toolkit found by the search and ticked. |
 | `images/get-started/select-animations.png` | Bake your first character | Content Browser: an idle, a walk and a run animation selected with Ctrl. |
 | `images/get-started/bake-vat-menu.png` | Bake your first character | Right-click menu on the selected animations, Bake VAT highlighted. |
