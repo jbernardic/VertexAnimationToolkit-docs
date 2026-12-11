@@ -23,6 +23,11 @@ jobs:
           command -v retype >/dev/null || export PATH="$PATH:$HOME/.dotnet/tools"
           retype build v1 --output "$RETYPE_OUTPUT_PATH/v1"
           test -e "$RETYPE_OUTPUT_PATH/v1/resources/js/config.js"
+          # The build rewrites v1/retype.manifest in the checkout. Put the checkout back the way action-build does
+          # after its own build, or action-github-pages cannot switch to the retype branch.
+          git reset --quiet HEAD -- .
+          git checkout -- .
+          git clean -d -x -q -f
 
       - uses: retypeapp/action-github-pages@latest
         with:
