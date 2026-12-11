@@ -1,29 +1,33 @@
-﻿# Introduction
+﻿# Vertex Animation Toolkit
 
-> Vertex Animation Toolkit is an Unreal Engine 5 plugin for creating and executing Vertex Animation Textures (VAT) derived from skeletal meshes. Vertex animations are important for rendering large numbers of instances and thus improving performance.
+> Fill your levels with thousands of animated characters without slowing your game down.
 
-- [Introduction](https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/index.md): Introduction
-- [Changelog](https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/changelog.md): Fixed broken playback when an animation has more frames than Max Texture Size (frame tiling now samples the correct texture slice and row)
+- [Vertex Animation Toolkit](https://jbernardic.github.io/VertexAnimationToolkit-docs/index.md): Vertex Animation Toolkit
+- [Upgrading from 1.x](https://jbernardic.github.io/VertexAnimationToolkit-docs/upgrading.md): Version 2.0 is a big update with a new, simpler workflow. Characters baked with 1.x don't work in 2.0, so bake them again. It takes one click per character.
+- [Changelog](https://jbernardic.github.io/VertexAnimationToolkit-docs/changelog.md): New one-click baking: right-click your animations and choose Bake VAT. Every bake makes a Bake Profile and an Animation Set
 
-## Get started
+## Get Started
 
-- [Installation](https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/get_started/01-installation.md): Install the plugin from the marketplace. Make sure it is enabled in your plugin settings.
-- [Generate Textures](https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/get_started/02-generate_textures.md): Choose an Animation Asset you want and click Bake VAT.
-- [Material Setup](https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/get_started/03-material_setup.md): Open the Static Mesh and Edit existing or Create a new Material
-- [Runtime](https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/get_started/04-runtime.md): To use vertex animation textures in your game, you can use one of the following systems:
-- [Max Texture Size](https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/get_started/05-max_texture_size.md): Max Texture Size is the upper limit for the dimensions of the position and normal texture arrays that Bake VAT generates. The toolkit never creates a texture larger than this value on either axis.
+- [Install the plugin](https://jbernardic.github.io/VertexAnimationToolkit-docs/get_started/01-installation.md): Open the Epic Games Launcher and go to your Fab Library.
+- [Bake your first character](https://jbernardic.github.io/VertexAnimationToolkit-docs/get_started/02-first_bake.md): Baking turns a character and its animations into an Animation Set: one asset you can drop into levels and use in Blueprints.
+- [Place characters in a level](https://jbernardic.github.io/VertexAnimationToolkit-docs/get_started/03-place_characters.md): The quickest way to see your baked character: drag it into a level.
+- [Spawn a crowd with Blueprints](https://jbernardic.github.io/VertexAnimationToolkit-docs/get_started/04-spawn_crowd.md): For big crowds, a single Vertex Animation Instanced Mesh component draws every character. You add characters to it, move them and tell them what to play.
 
-## Material nodes
+## Guides
 
-- [Play Animation](https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/material_nodes/01-play_animation.md): Use this node inside your static mesh material to play vertex animation.
-- [Play Helper](https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/material_nodes/02-play_helper.md): Use this node to easily handle switching between multiple animations.
+- [Change animations and meshes](https://jbernardic.github.io/VertexAnimationToolkit-docs/guides/01-bake_profile.md): Everything about a baked character lives in its Bake Profile, the VATP_ asset next to the Animation Set. Open it to add animations, add more characters or change settings, then click Bake again.
+- [Control animations](https://jbernardic.github.io/VertexAnimationToolkit-docs/guides/02-animations.md): Both components play animations the same way. On a Vertex Animation Instanced Mesh, every function also takes the Instance ID of the character it's for. On a Vertex Animation Instance Component, it always means that one character.
+- [Materials and colours](https://jbernardic.github.io/VertexAnimationToolkit-docs/guides/03-materials.md): When you bake, the plugin makes copies of your character's materials and prepares them for crowds. Your original materials are never changed.
+- [Shadows and performance](https://jbernardic.github.io/VertexAnimationToolkit-docs/guides/04-performance.md): The plugin is fast out of the box. These tips help when you go to many thousands of characters or target slower hardware.
+- [Bake from scripts](https://jbernardic.github.io/VertexAnimationToolkit-docs/guides/05-automation.md): Baking many characters, or baking on a build machine? You can bake Bake Profiles without opening them.
+- [UEFN guide](https://jbernardic.github.io/VertexAnimationToolkit-docs/guides/06-uefn.md): You can bake a character in Unreal Engine and bring it into Unreal Editor for Fortnite (UEFN). Once migrated, you place the static mesh in your island and pick animations on a Material Instance or from Verse.
 
-## Runtime
+## Reference
 
-- [ISM or HISM](https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/runtime/01-ism_hism.md): Use ISM instead of HISM on engine version 5.4 and above, as it supports LODs just as well and provides better performance.
-- [Vertex Animation Subsystem](https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/runtime/02-vertex_animation_subsystem.md): This is a subsystem that makes it easy to create and update instances without worrying about the technology under the hood. It provides functions for handling instances which are exposed to blueprint.
-- [Vertex Animation Instance (component)](https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/runtime/03-vertex_animation_instance.md): Use this if you want to use vertex animations for individual actors in the scene. For each actor that contains the component, this component will create and update ISM / HISM instances automatically.
-
-## UEFN
-
-- [Using VAT in UEFN](https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/uefn/01-uefn_tutorial.md): Vertex Animation Toolkit is an Unreal Engine editor plugin, and UEFN does not load custom plugins. You can still use vertex animation textures in your Fortnite island: bake them in Unreal Engine 5, then copy the generated assets and the plugin's material functions into your UEFN project.
+- [Bake Profile](https://jbernardic.github.io/VertexAnimationToolkit-docs/reference/01-bake_profile.md): The Bake Profile (VATP_) is the recipe for a baked character: which meshes and animations to bake, and how. Click Bake in its toolbar after every change. New to it?
+- [Vertex Animation Instanced Mesh](https://jbernardic.github.io/VertexAnimationToolkit-docs/reference/02-crowd_mesh.md): A component that draws a whole crowd. Add characters with Add Instance and keep the Instance ID it returns: every other function uses it. New to it? Follow Spawn a crowd with Blueprints first.
+- [Vertex Animation Instance Component](https://jbernardic.github.io/VertexAnimationToolkit-docs/reference/03-single_instance.md): A component for one character. Dragging an Animation Set into a level creates a Vertex Animation Actor with this component, and you can add it to your own Blueprints too.
+- [Animation Set](https://jbernardic.github.io/VertexAnimationToolkit-docs/reference/04-animation_set.md): The Animation Set (VAT_) is what a bake makes: your character, ready to play. Use it in placed characters and crowds. To change it, edit its Bake Profile and click Bake.
+- [Project Settings](https://jbernardic.github.io/VertexAnimationToolkit-docs/reference/05-project_settings.md): Find them in Edit > Project Settings > Plugins > Vertex Animation Toolkit. They're saved with your project, so your whole team shares them.
+- [How it works](https://jbernardic.github.io/VertexAnimationToolkit-docs/reference/06-how_it_works.md): You don't need any of this to use the plugin. It's here if you're curious, or want to understand a warning.
+- [Material functions](https://jbernardic.github.io/VertexAnimationToolkit-docs/reference/07-material_functions.md): You only need this page if you build a crowd material completely by hand. Normally, baking sets up your materials for you.

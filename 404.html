@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-root" content="/VertexAnimationToolkit-docs-v2">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.842127381884">
+    <meta name="turbo-root" content="/VertexAnimationToolkit-docs">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850320764613">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -13,33 +13,33 @@
     <!-- Primary Meta Tags -->
     <title>404</title>
     <meta name="title" content="404">
-    <meta http-equiv="refresh" content="0; url=.">
+    <meta http-equiv="refresh" content="0; url=https://jbernardic.github.io/VertexAnimationToolkit-docs/">
 
     <!-- Canonical -->
-    <link rel="canonical" href="https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/404.html">
-    <link rel="sitemap" type="application/xml" title="Sitemap" href="https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/sitemap.xml">
+    <link rel="canonical" href="https://jbernardic.github.io/VertexAnimationToolkit-docs/404.html">
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="https://jbernardic.github.io/VertexAnimationToolkit-docs/sitemap.xml">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/404.html">
+    <meta property="og:url" content="https://jbernardic.github.io/VertexAnimationToolkit-docs/404.html">
     <meta property="og:title" content="404">
     <meta property="og:site_name" content="Vertex Animation Toolkit">
     <meta property="og:locale" content="en_US">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/404.html">
+    <meta name="twitter:url" content="https://jbernardic.github.io/VertexAnimationToolkit-docs/404.html">
     <meta name="twitter:title" content="404">
 
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
-    <link href="/VertexAnimationToolkit-docs-v2/resources/css/retype.css?v=4.6.0.842127381884" rel="stylesheet">
+    <link href="/VertexAnimationToolkit-docs/resources/css/retype.css?v=4.6.0.850320764613" rel="stylesheet">
 
-    <script data-cfasync="false" src="/VertexAnimationToolkit-docs-v2/resources/js/config.js?v=4.6.0.842127381884" data-turbo-eval="false" defer></script>
-    <script data-cfasync="false" src="/VertexAnimationToolkit-docs-v2/resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="/VertexAnimationToolkit-docs-v2/resources/js/lunr.js?v=4.6.0.842127381884" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="/VertexAnimationToolkit-docs/resources/js/config.js?v=4.6.0.850320764613" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="/VertexAnimationToolkit-docs/resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="/VertexAnimationToolkit-docs/resources/js/lunr.js?v=4.6.0.850320764613" data-turbo-eval="false" defer></script>
 
-    <!-- Floating "Get it on Fab" button, shown on every page (matches janxy.dev) -->
+    <!-- Floating "Get it on Fab" button, shown on every page -->
     <style>
       .fab-float {
         position: fixed;
@@ -91,6 +91,122 @@
         }
       })();
     </script>
+    <!-- Versions: the 2.0 docs are the site root, the 1.x docs are /v1/ (their own Retype project in v1/). This block
+         turns the header's label ("2.0" / "1.x") into a version menu and sends old 1.x links to /v1/.
+         v1/_includes/head.html is a copy of this file; keep the two identical. -->
+    <script>
+      (function () {
+        // Pages that only exist in 1.x: an old link to one lands on the 404 page at the site root, so send it to /v1/.
+        var old = location.pathname.match(/^(.*?\/)((?:material_nodes|runtime|uefn)\/.*|get_started\/0(?:2-generate_textures|3-material_setup|4-runtime|5-max_texture_size)\b.*)$/);
+        if (old && old[1].indexOf("/v1/") < 0) {
+          location.replace(old[1] + "v1/" + old[2] + location.search + location.hash);
+        }
+      })();
+    </script>
+    <style>
+      .vat-version { position: relative; display: inline-block; }
+      .vat-version #retype-branding-label { cursor: pointer; user-select: none; white-space: nowrap; }
+      .vat-version-caret { display: inline-block; margin-left: .3rem; vertical-align: -1px; opacity: .85; }
+      .vat-version-caret svg { display: block; }
+      .vat-version-menu {
+        position: absolute; left: 1rem; top: calc(100% + .45rem); z-index: 1001; min-width: 12rem; padding: .35rem;
+        border-radius: .5rem; background: #fff; border: 1px solid #e5e7eb; box-shadow: 0 10px 30px rgba(0, 0, 0, .18);
+        font-size: .875rem; line-height: 1.25;
+      }
+      .vat-version-menu[hidden] { display: none; }
+      .vat-version-menu a {
+        display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .55rem .7rem;
+        border-radius: .35rem; color: #1f2937; text-decoration: none;
+      }
+      .vat-version-menu a:hover, .vat-version-menu a:focus { background: #f3f4f6; outline: none; }
+      .vat-version-menu a[aria-current="true"] { font-weight: 600; }
+      .vat-version-menu a small { color: #6b7280; font-size: .75rem; }
+      html.dark .vat-version-menu { background: #1f2329; border-color: #343a43; box-shadow: 0 10px 30px rgba(0, 0, 0, .55); }
+      html.dark .vat-version-menu a { color: #e5e7eb; }
+      html.dark .vat-version-menu a:hover, html.dark .vat-version-menu a:focus { background: #2b3038; }
+      html.dark .vat-version-menu a small { color: #9ca3af; }
+    </style>
+    <script>
+      (function () {
+        var VERSIONS = [
+          { name: "2.0", note: "latest", path: "" },
+          { name: "1.x", note: "", path: "v1/" },
+        ];
+        // Pages with the same address in both versions keep it when switching; any other page goes to the home page.
+        var SHARED = ["", "changelog/", "get_started/01-installation/"];
+
+        function ensure() {
+          var label = document.getElementById("retype-branding-label");
+          var logo = document.getElementById("retype-branding-logo");
+          if (!label || !logo || label.closest(".vat-version")) return;
+
+          // The logo links to this version's home: the site root, or the site root + v1/.
+          var home = new URL(logo.getAttribute("href"), location.href).pathname;
+          var current = /\/v1\/$/.test(home) ? VERSIONS[1] : VERSIONS[0];
+          var root = home.slice(0, home.length - current.path.length);
+          var page = location.pathname.indexOf(home) === 0 ? location.pathname.slice(home.length) : "";
+          if (SHARED.indexOf(page) < 0) page = "";
+
+          var box = document.createElement("span");
+          box.className = "vat-version";
+          label.parentNode.insertBefore(box, label);
+          box.appendChild(label);
+          label.setAttribute("role", "button");
+          label.setAttribute("tabindex", "0");
+          label.setAttribute("aria-haspopup", "true");
+          label.setAttribute("aria-expanded", "false");
+          label.title = "Choose the documentation version";
+          var caret = document.createElement("span");
+          caret.className = "vat-version-caret";
+          caret.innerHTML = '<svg viewBox="0 0 16 16" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>';
+          label.appendChild(caret);
+
+          var menu = document.createElement("div");
+          menu.className = "vat-version-menu";
+          menu.hidden = true;
+          VERSIONS.forEach(function (v) {
+            var a = document.createElement("a");
+            // The page's own origin, so a local preview stays local.
+            a.href = location.origin + root + v.path + page;
+            a.setAttribute("aria-current", v === current ? "true" : "false");
+            a.innerHTML = "<span>Version " + v.name + (v.note ? " <small>(" + v.note + ")</small>" : "") + "</span>" +
+              (v === current ? "<span>\u2713</span>" : "");
+            menu.appendChild(a);
+          });
+          box.appendChild(menu);
+        }
+
+        // Retype's app rebuilds the header from the page after it loads, which keeps these elements but drops any
+        // listeners on them, so clicks and keys are handled once, on the document.
+        function toggle(open) {
+          var menu = document.querySelector(".vat-version-menu");
+          var label = document.querySelector(".vat-version #retype-branding-label");
+          if (!menu || !label) return;
+          if (open === undefined) open = menu.hidden;
+          menu.hidden = !open;
+          label.setAttribute("aria-expanded", open ? "true" : "false");
+        }
+        document.addEventListener("click", function (e) {
+          var t = e.target instanceof Element ? e.target : null;
+          if (t && t.closest(".vat-version #retype-branding-label")) { e.preventDefault(); toggle(); }
+          else if (!t || !t.closest(".vat-version")) toggle(false);
+        });
+        document.addEventListener("keydown", function (e) {
+          var t = e.target instanceof Element ? e.target : null;
+          if ((e.key === "Enter" || e.key === " ") && t && t.closest(".vat-version #retype-branding-label")) {
+            e.preventDefault(); toggle();
+          } else if (e.key === "Escape") toggle(false);
+        });
+
+        // Add the menu again whenever the header is rebuilt (page loads, Retype's navigation).
+        document.addEventListener("DOMContentLoaded", function () {
+          ensure();
+          new MutationObserver(ensure).observe(document.body, { childList: true, subtree: true });
+        });
+        document.addEventListener("turbo:load", ensure);
+        if (document.readyState !== "loading") ensure();
+      })();
+    </script>
 
 </head>
 <body>
@@ -107,7 +223,7 @@
     </script>
 
     <p>
-        Please see <a href="." class="text-base-link hover:text-base-link-hover">.</a>
+        Please see <a href="https://jbernardic.github.io/VertexAnimationToolkit-docs/" class="text-base-link hover:text-base-link-hover">https://jbernardic.github.io/VertexAnimationToolkit-docs/</a>
     </p>
 </div>
 

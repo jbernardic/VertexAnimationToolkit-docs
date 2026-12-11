@@ -1,55 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/</loc>
-    <lastmod>2026-09-07T22:16:03Z</lastmod>
+    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs/</loc>
+    <lastmod>2026-12-11T17:12:24Z</lastmod>
   </url>
   <url>
-    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/get_started/04-runtime/</loc>
-    <lastmod>2026-09-07T22:16:03Z</lastmod>
+    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs/upgrading/</loc>
+    <lastmod>2026-12-11T17:12:24Z</lastmod>
   </url>
   <url>
-    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/uefn/01-uefn_tutorial/</loc>
-    <lastmod>2026-09-07T22:16:03Z</lastmod>
+    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs/guides/03-materials/</loc>
+    <lastmod>2026-12-11T17:12:24Z</lastmod>
   </url>
   <url>
-    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/get_started/02-generate_textures/</loc>
-    <lastmod>2026-09-07T22:16:03Z</lastmod>
+    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs/guides/02-animations/</loc>
+    <lastmod>2026-12-11T17:12:24Z</lastmod>
   </url>
   <url>
-    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/get_started/03-material_setup/</loc>
-    <lastmod>2026-09-07T22:16:03Z</lastmod>
+    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs/get_started/04-spawn_crowd/</loc>
+    <lastmod>2026-12-11T17:12:24Z</lastmod>
   </url>
   <url>
-    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/get_started/01-installation/</loc>
-    <lastmod>2026-09-07T22:16:03Z</lastmod>
+    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs/reference/01-bake_profile/</loc>
+    <lastmod>2026-12-11T17:12:24Z</lastmod>
   </url>
   <url>
-    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/get_started/05-max_texture_size/</loc>
-    <lastmod>2026-09-07T22:16:03Z</lastmod>
+    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs/get_started/02-first_bake/</loc>
+    <lastmod>2026-12-11T17:12:24Z</lastmod>
   </url>
   <url>
-    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/changelog/</loc>
-    <lastmod>2026-09-07T22:16:03Z</lastmod>
+    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs/get_started/03-place_characters/</loc>
+    <lastmod>2026-12-11T17:12:24Z</lastmod>
   </url>
   <url>
-    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/runtime/01-ism_hism/</loc>
-    <lastmod>2026-09-07T22:16:03Z</lastmod>
+    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs/get_started/01-installation/</loc>
+    <lastmod>2026-12-11T17:12:24Z</lastmod>
   </url>
   <url>
-    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/material_nodes/01-play_animation/</loc>
-    <lastmod>2026-09-07T22:16:03Z</lastmod>
+    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs/guides/01-bake_profile/</loc>
+    <lastmod>2026-12-11T17:12:24Z</lastmod>
   </url>
   <url>
-    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/runtime/02-vertex_animation_subsystem/</loc>
-    <lastmod>2026-09-07T22:16:03Z</lastmod>
+    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs/reference/02-crowd_mesh/</loc>
+    <lastmod>2026-12-11T17:12:24Z</lastmod>
   </url>
   <url>
-    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/material_nodes/02-play_helper/</loc>
-    <lastmod>2026-09-07T22:16:03Z</lastmod>
+    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs/reference/03-single_instance/</loc>
+    <lastmod>2026-12-11T17:12:24Z</lastmod>
   </url>
   <url>
-    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/runtime/03-vertex_animation_instance/</loc>
-    <lastmod>2026-09-07T22:16:03Z</lastmod>
+    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs/changelog/</loc>
+    <lastmod>2026-12-11T17:12:24Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs/guides/06-uefn/</loc>
+    <lastmod>2026-12-11T17:12:24Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs/guides/04-performance/</loc>
+    <lastmod>2026-12-11T17:12:24Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs/guides/05-automation/</loc>
+    <lastmod>2026-12-11T17:12:24Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs/reference/04-animation_set/</loc>
+    <lastmod>2026-12-11T17:12:24Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs/reference/06-how_it_works/</loc>
+    <lastmod>2026-12-11T17:12:24Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs/reference/07-material_functions/</loc>
+    <lastmod>2026-12-11T17:12:24Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jbernardic.github.io/VertexAnimationToolkit-docs/reference/05-project_settings/</loc>
+    <lastmod>2026-12-11T17:12:24Z</lastmod>
   </url>
 </urlset>

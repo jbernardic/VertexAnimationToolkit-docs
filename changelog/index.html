@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-root" content="/VertexAnimationToolkit-docs-v2">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.842127381884">
+    <meta name="turbo-root" content="/VertexAnimationToolkit-docs">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850320764613">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -13,38 +13,38 @@
     <!-- Primary Meta Tags -->
     <title>Changelog</title>
     <meta name="title" content="Changelog">
-    <meta name="description" content="Fixed broken playback when an animation has more frames than Max Texture Size (frame tiling now samples the correct texture slice and row)">
+    <meta name="description" content="New one-click baking: right-click your animations and choose Bake VAT. Every bake makes a Bake Profile and an Animation Set">
 
     <!-- Canonical -->
-    <link rel="canonical" href="https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/changelog/">
-    <link rel="sitemap" type="application/xml" title="Sitemap" href="https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/sitemap.xml">
+    <link rel="canonical" href="https://jbernardic.github.io/VertexAnimationToolkit-docs/changelog/">
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="https://jbernardic.github.io/VertexAnimationToolkit-docs/sitemap.xml">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/changelog/">
+    <meta property="og:url" content="https://jbernardic.github.io/VertexAnimationToolkit-docs/changelog/">
     <meta property="og:title" content="Changelog">
-    <meta property="og:description" content="Fixed broken playback when an animation has more frames than Max Texture Size (frame tiling now samples the correct texture slice and row)">
+    <meta property="og:description" content="New one-click baking: right-click your animations and choose Bake VAT. Every bake makes a Bake Profile and an Animation Set">
     <meta property="og:site_name" content="Vertex Animation Toolkit">
     <meta property="og:locale" content="en_US">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/changelog/">
+    <meta name="twitter:url" content="https://jbernardic.github.io/VertexAnimationToolkit-docs/changelog/">
     <meta name="twitter:title" content="Changelog">
-    <meta name="twitter:description" content="Fixed broken playback when an animation has more frames than Max Texture Size (frame tiling now samples the correct texture slice and row)">
+    <meta name="twitter:description" content="New one-click baking: right-click your animations and choose Bake VAT. Every bake makes a Bake Profile and an Animation Set">
 
     <!-- Alternate Markdown -->
-    <link rel="alternate" type="text/markdown" href="https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/changelog.md">
+    <link rel="alternate" type="text/markdown" href="https://jbernardic.github.io/VertexAnimationToolkit-docs/changelog.md">
 
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
-    <link href="../resources/css/retype.css?v=4.6.0.842127381884" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.850320764613" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.842127381884" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.850320764613" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.842127381884" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.850320764613" data-turbo-eval="false" defer></script>
 
-    <!-- Floating "Get it on Fab" button, shown on every page (matches janxy.dev) -->
+    <!-- Floating "Get it on Fab" button, shown on every page -->
     <style>
       .fab-float {
         position: fixed;
@@ -96,6 +96,122 @@
         }
       })();
     </script>
+    <!-- Versions: the 2.0 docs are the site root, the 1.x docs are /v1/ (their own Retype project in v1/). This block
+         turns the header's label ("2.0" / "1.x") into a version menu and sends old 1.x links to /v1/.
+         v1/_includes/head.html is a copy of this file; keep the two identical. -->
+    <script>
+      (function () {
+        // Pages that only exist in 1.x: an old link to one lands on the 404 page at the site root, so send it to /v1/.
+        var old = location.pathname.match(/^(.*?\/)((?:material_nodes|runtime|uefn)\/.*|get_started\/0(?:2-generate_textures|3-material_setup|4-runtime|5-max_texture_size)\b.*)$/);
+        if (old && old[1].indexOf("/v1/") < 0) {
+          location.replace(old[1] + "v1/" + old[2] + location.search + location.hash);
+        }
+      })();
+    </script>
+    <style>
+      .vat-version { position: relative; display: inline-block; }
+      .vat-version #retype-branding-label { cursor: pointer; user-select: none; white-space: nowrap; }
+      .vat-version-caret { display: inline-block; margin-left: .3rem; vertical-align: -1px; opacity: .85; }
+      .vat-version-caret svg { display: block; }
+      .vat-version-menu {
+        position: absolute; left: 1rem; top: calc(100% + .45rem); z-index: 1001; min-width: 12rem; padding: .35rem;
+        border-radius: .5rem; background: #fff; border: 1px solid #e5e7eb; box-shadow: 0 10px 30px rgba(0, 0, 0, .18);
+        font-size: .875rem; line-height: 1.25;
+      }
+      .vat-version-menu[hidden] { display: none; }
+      .vat-version-menu a {
+        display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .55rem .7rem;
+        border-radius: .35rem; color: #1f2937; text-decoration: none;
+      }
+      .vat-version-menu a:hover, .vat-version-menu a:focus { background: #f3f4f6; outline: none; }
+      .vat-version-menu a[aria-current="true"] { font-weight: 600; }
+      .vat-version-menu a small { color: #6b7280; font-size: .75rem; }
+      html.dark .vat-version-menu { background: #1f2329; border-color: #343a43; box-shadow: 0 10px 30px rgba(0, 0, 0, .55); }
+      html.dark .vat-version-menu a { color: #e5e7eb; }
+      html.dark .vat-version-menu a:hover, html.dark .vat-version-menu a:focus { background: #2b3038; }
+      html.dark .vat-version-menu a small { color: #9ca3af; }
+    </style>
+    <script>
+      (function () {
+        var VERSIONS = [
+          { name: "2.0", note: "latest", path: "" },
+          { name: "1.x", note: "", path: "v1/" },
+        ];
+        // Pages with the same address in both versions keep it when switching; any other page goes to the home page.
+        var SHARED = ["", "changelog/", "get_started/01-installation/"];
+
+        function ensure() {
+          var label = document.getElementById("retype-branding-label");
+          var logo = document.getElementById("retype-branding-logo");
+          if (!label || !logo || label.closest(".vat-version")) return;
+
+          // The logo links to this version's home: the site root, or the site root + v1/.
+          var home = new URL(logo.getAttribute("href"), location.href).pathname;
+          var current = /\/v1\/$/.test(home) ? VERSIONS[1] : VERSIONS[0];
+          var root = home.slice(0, home.length - current.path.length);
+          var page = location.pathname.indexOf(home) === 0 ? location.pathname.slice(home.length) : "";
+          if (SHARED.indexOf(page) < 0) page = "";
+
+          var box = document.createElement("span");
+          box.className = "vat-version";
+          label.parentNode.insertBefore(box, label);
+          box.appendChild(label);
+          label.setAttribute("role", "button");
+          label.setAttribute("tabindex", "0");
+          label.setAttribute("aria-haspopup", "true");
+          label.setAttribute("aria-expanded", "false");
+          label.title = "Choose the documentation version";
+          var caret = document.createElement("span");
+          caret.className = "vat-version-caret";
+          caret.innerHTML = '<svg viewBox="0 0 16 16" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>';
+          label.appendChild(caret);
+
+          var menu = document.createElement("div");
+          menu.className = "vat-version-menu";
+          menu.hidden = true;
+          VERSIONS.forEach(function (v) {
+            var a = document.createElement("a");
+            // The page's own origin, so a local preview stays local.
+            a.href = location.origin + root + v.path + page;
+            a.setAttribute("aria-current", v === current ? "true" : "false");
+            a.innerHTML = "<span>Version " + v.name + (v.note ? " <small>(" + v.note + ")</small>" : "") + "</span>" +
+              (v === current ? "<span>\u2713</span>" : "");
+            menu.appendChild(a);
+          });
+          box.appendChild(menu);
+        }
+
+        // Retype's app rebuilds the header from the page after it loads, which keeps these elements but drops any
+        // listeners on them, so clicks and keys are handled once, on the document.
+        function toggle(open) {
+          var menu = document.querySelector(".vat-version-menu");
+          var label = document.querySelector(".vat-version #retype-branding-label");
+          if (!menu || !label) return;
+          if (open === undefined) open = menu.hidden;
+          menu.hidden = !open;
+          label.setAttribute("aria-expanded", open ? "true" : "false");
+        }
+        document.addEventListener("click", function (e) {
+          var t = e.target instanceof Element ? e.target : null;
+          if (t && t.closest(".vat-version #retype-branding-label")) { e.preventDefault(); toggle(); }
+          else if (!t || !t.closest(".vat-version")) toggle(false);
+        });
+        document.addEventListener("keydown", function (e) {
+          var t = e.target instanceof Element ? e.target : null;
+          if ((e.key === "Enter" || e.key === " ") && t && t.closest(".vat-version #retype-branding-label")) {
+            e.preventDefault(); toggle();
+          } else if (e.key === "Escape") toggle(false);
+        });
+
+        // Add the menu again whenever the header is rebuilt (page loads, Retype's navigation).
+        document.addEventListener("DOMContentLoaded", function () {
+          ensure();
+          new MutationObserver(ensure).observe(document.body, { childList: true, subtree: true });
+        });
+        document.addEventListener("turbo:load", ensure);
+        if (document.readyState !== "loading") ensure();
+      })();
+    </script>
 
 </head>
 <body>
@@ -111,9 +227,9 @@
             <!-- Logo -->
             <div class="flex items-center justify-between h-full py-2 md:w-75">
                 <div class="flex items-center px-2 md:px-6">
-                    <a id="retype-branding-logo" href="https://jbernardic.github.io/VertexAnimationToolkit-docs-v2/" class="flex items-center leading-snug text-xl">
+                    <a id="retype-branding-logo" href="https://jbernardic.github.io/VertexAnimationToolkit-docs/" class="flex items-center leading-snug text-xl">
                         <span class="dark:text-white font-bold line-clamp-1 md:line-clamp-2">Vertex Animation Toolkit</span>
-                    </a><span id="retype-branding-label" class="inline-flex mt-1 px-2 py-1 ml-4 text-xs font-medium leading-none items-center rounded-md bg-branding-label-bg text-branding-label-text ring-1 ring-branding-label-border ring-inset md:inline-block">Docs</span>
+                    </a><span id="retype-branding-label" class="inline-flex mt-1 px-2 py-1 ml-4 text-xs font-medium leading-none items-center rounded-md bg-branding-label-bg text-branding-label-text ring-1 ring-branding-label-border ring-inset md:inline-block">2.0</span>
                 </div>
     
                 <span class="hidden h-8 border-r md:inline-block border-base-border"></span>
@@ -189,6 +305,24 @@
 
                 <!-- Page content  -->
 <h1 id="changelog">Changelog</h1>
+<doc-panel id="bupdate-200b-_1272026_">
+    <template #title><b>Update 2.0.0</b> <em>12/7/2026</em></template>
+<ul>
+<li>New one-click baking: right-click your animations and choose <b>Bake VAT</b>. Every bake makes a <b>Bake Profile</b> and an <b>Animation Set</b></li>
+<li>Bake several characters, attachments, montages, composites and blend spaces together</li>
+<li>Unreal Engine 5.8 and 5.9 draw crowds with Unreal&#x27;s <b>Instanced Skinned Mesh</b>, the fastest method, with an automatic backup for other platforms</li>
+<li>New <b>Bone VAT</b>: much smaller bakes that run on every engine version and on mobile</li>
+<li>Your materials are kept and set up for you</li>
+<li>New <b>Vertex Animation Instanced Mesh</b> component: spawn, move and animate thousands of characters, with blending, montages, blend spaces and animation events</li>
+<li>New <b>Layers</b>: play an animation on part of the body, like a punch on the upper body while the legs keep walking. Upper-body montages use them by themselves (Instanced Skinned Mesh)</li>
+<li>Drag an Animation Set into a level to place animated characters, with a live preview in the editor</li>
+<li>Only characters within 50 m cast shadows by default, for much faster crowds</li>
+<li>All settings in <b>Project Settings &gt; Plugins &gt; Vertex Animation Toolkit</b></li>
+<li>New <b>Validate</b> button, plus baking from Python and the command line</li>
+<li>New <b>For UEFN</b> option in the Bake Profile: bake self-contained characters for Unreal Editor for Fortnite and pick animations in Material Instances or Verse</li>
+<li>Version 1.x bakes, materials and functions were replaced. See <b>Upgrading from 1.x</b></li>
+</ul>
+</doc-panel>
 <doc-panel id="bupdate-129b-_922026_">
     <template #title><b>Update 1.2.9</b> <em>9/2/2026</em></template>
 <ul>
@@ -245,11 +379,11 @@
             
                 <nav id="retype-nextprev" class="print:hidden flex mt-14">
                     <div class="w-1/2">
-                        <a class="px-5 py-4 h-full flex items-center break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-r rounded-l-lg transition-colors duration-150 relative hover:z-5" href="../uefn/01-uefn_tutorial/">
+                        <a class="px-5 py-4 h-full flex items-center break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-r rounded-l-lg transition-colors duration-150 relative hover:z-5" href="../upgrading/">
                             <svg xmlns="http://www.w3.org/2000/svg" class="mr-3" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" overflow="visible"><path d="M19 11H7.41l5.29-5.29a.996.996 0 10-1.41-1.41l-7 7a1 1 0 000 1.42l7 7a1.024 1.024 0 001.42-.01.996.996 0 000-1.41L7.41 13H19c.55 0 1-.45 1-1s-.45-1-1-1z" /><path fill="none" d="M0 0h24v24H0z" /></svg>
                             <span>
                                 <span class="block text-xs font-normal text-base-text-muted">Previous</span>
-                                <span class="block mt-1">Using VAT in UEFN</span>
+                                <span class="block mt-1">Upgrading from 1.​x</span>
                             </span>
                         </a>
                     </div>
