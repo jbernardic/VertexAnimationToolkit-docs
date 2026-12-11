@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Vertex Animation Toolkit</title>
+  <!-- While the 2.0 docs are hidden, the docs workflow (.github/workflows/retype-action.yml) publishes this page as the
+       site root's index.html and 404.html. It sends every address to the same page in the 1.x docs under /v1/, or to
+       their home page when the 1.x docs have no such page. Retype skips this folder (its name starts with _). -->
+  <script>
+    (function () {
+      var base = "/VertexAnimationToolkit-docs/";
+      var path = location.pathname;
+      var page = path.indexOf(base) === 0 ? path.slice(base.length) : "";
+      // A missing page under /v1/ goes to the 1.x home page instead of /v1/v1/..., which would loop.
+      if (page.indexOf("v1/") === 0 || page === "index.html") page = "";
+      location.replace(base + "v1/" + page + location.search + location.hash);
+    })();
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=/VertexAnimationToolkit-docs/v1/"></noscript>
+</head>
+<body>
+  <p><a href="/VertexAnimationToolkit-docs/v1/">Vertex Animation Toolkit documentation</a></p>
+</body>
+</html>

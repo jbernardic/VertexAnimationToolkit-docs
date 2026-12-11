@@ -87,6 +87,11 @@
 </style>
 <script>
   (function () {
+    // false while the 2.0 docs are hidden: then the docs workflow changes this line in v1/_includes/head.html, the
+    // 1.x docs are the only version and get no menu (repository variable SHOW_V2, .github/workflows/retype-action.yml).
+    var SHOW_V2 = true;
+    if (!SHOW_V2) return;
+
     var VERSIONS = [
       { name: "2.0", note: "latest", path: "" },
       { name: "1.x", note: "", path: "v1/" },

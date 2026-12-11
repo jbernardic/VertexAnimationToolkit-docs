@@ -17,6 +17,19 @@ jobs:
       # The 2.0 docs, at the site root.
       - uses: retypeapp/action-build@latest
 
+      # The 2.0 docs are published only when the repository variable SHOW_V2 is true (Settings > Secrets and variables
+      # > Actions > Variables; changing it does not publish anything, run this workflow again afterwards). Until then
+      # the site root only sends every address to the 1.x docs, and the 1.x docs have no version menu.
+      - name: Hide the 2.0 docs
+        if: vars.SHOW_V2 != 'true'
+        run: |
+          find "$RETYPE_OUTPUT_PATH" -mindepth 1 -delete
+          cp _redirect_to_v1/index.html "$RETYPE_OUTPUT_PATH/index.html"
+          cp _redirect_to_v1/index.html "$RETYPE_OUTPUT_PATH/404.html"
+          touch "$RETYPE_OUTPUT_PATH/.nojekyll"
+          sed -i 's/var SHOW_V2 = true;/var SHOW_V2 = false;/' v1/_includes/head.html
+          grep -q 'var SHOW_V2 = false;' v1/_includes/head.html
+
       # The 1.x docs (their own Retype project in v1/), into /v1/ of the same site.
       - name: Build the 1.x docs
         run: |
